@@ -1,0 +1,212 @@
+{
+ "week": "2026-W51",
+ "generated_utc": "2026-12-18T05:50:07Z",
+ "counts": {
+  "most_played": 100,
+  "top_sellers": 46,
+  "new_releases_tracked": 11,
+  "indie_new_releases": 11
+ },
+ "breakouts": [
+  {
+   "appid": 4522670,
+   "name": "PBA Pro Bowling 2027",
+   "release_date": "2026-12-17",
+   "price_usd": 39.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Simulation",
+    "Sports"
+   ],
+   "total_reviews": 20,
+   "pct_positive": 95.0,
+   "est_net_usd": 15396,
+   "ccu_now": 255
+  },
+  {
+   "appid": 3992010,
+   "name": "Maximilian Spee",
+   "release_date": "2026-12-17",
+   "price_usd": 54.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Indie",
+    "Simulation",
+    "Strategy"
+   ],
+   "total_reviews": 10,
+   "pct_positive": 20.0,
+   "est_net_usd": 10585,
+   "ccu_now": 0
+  },
+  {
+   "appid": 5614750,
+   "name": "Scary Trucker",
+   "release_date": "2026-12-17",
+   "price_usd": 4.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+   ],
+   "total_reviews": 66,
+   "pct_positive": 51.5,
+   "est_net_usd": 6339,
+   "ccu_now": 94
+  },
+  {
+   "appid": 5277580,
+   "name": "The Nugget",
+   "release_date": "2026-12-17",
+   "price_usd": 14.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Early Access",
+    "Mining",
+    "Simulation",
+    "Sandbox",
+    "Realistic",
+    "Open World",
+    "Economy",
+    "Automobile Sim",
+    "Driving",
+    "Resource Management"
+   ],
+   "total_reviews": 12,
+   "pct_positive": 66.7,
+   "est_net_usd": 3462,
+   "ccu_now": 0
+  },
+  {
+   "appid": 2423280,
+   "name": "Pirates: Rogue's Fortune",
+   "release_date": "2026-12-17",
+   "price_usd": 12.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ],
+   "total_reviews": 10,
+   "pct_positive": 100.0,
+   "est_net_usd": 2500,
+   "ccu_now": 0
+  },
+  {
+   "appid": 5346440,
+   "name": "Territory Battle",
+   "release_date": "2026-12-17",
+   "price_usd": 9.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Indie",
+    "Strategy"
+   ],
+   "total_reviews": 12,
+   "pct_positive": 83.3,
+   "est_net_usd": 2307,
+   "ccu_now": 127
+  },
+  {
+   "appid": 2826540,
+   "name": "Invaders Tower Defense Online",
+   "release_date": "2026-12-17",
+   "price_usd": 2.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Strategy",
+    "Tower Defense",
+    "Action RTS",
+    "3D",
+    "Isometric",
+    "Early Access",
+    "Indie",
+    "Building",
+    "Futuristic",
+    "Class-Based"
+   ],
+   "total_reviews": 25,
+   "pct_positive": 92.0,
+   "est_net_usd": 1438,
+   "ccu_now": 0
+  },
+  {
+   "appid": 4909910,
+   "name": "Monotony Idle",
+   "release_date": "2026-12-17",
+   "price_usd": 2.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Casual",
+    "Indie",
+    "RPG",
+    "Simulation"
+   ],
+   "total_reviews": 24,
+   "pct_positive": 83.3,
+   "est_net_usd": 1381,
+   "ccu_now": 5
+  },
+  {
+   "appid": 4856230,
+   "name": "Solo Chudding",
+   "release_date": "2026-12-17",
+   "price_usd": 4.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Action",
+    "Indie"
+   ],
+   "total_reviews": 13,
+   "pct_positive": 84.6,
+   "est_net_usd": 1248,
+   "ccu_now": 14
+  },
+  {
+   "appid": 4454280,
+   "name": "ARCHIVIST: Tidy Up & Sort",
+   "release_date": "2026-12-17",
+   "price_usd": 4.99,
+   "team_class": "self_published_indie",
+   "tags": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Early Access"
+   ],
+   "total_reviews": 11,
+   "pct_positive": 54.5,
+   "est_net_usd": 1056,
+   "ccu_now": 12
+  }
+ ],
+ "tag_momentum": [
+  {
+   "tag": "Simulation",
+   "weight_usd": 32320
+  },
+  {
+   "tag": "Indie",
+   "weight_usd": 16924
+  },
+  {
+   "tag": "Sports",
+   "weight_usd": 15396
+  },
+  {
+   "tag": "Strategy",
+   "weight_usd": 10585
+  },
+  {
+   "tag": "Adventure",
+   "weight_usd": 6339
+  }
+ ],
+ "assumptions": {
+  "review_multiplier": 35,
+  "net_factor": 0.55,
+  "note": "Revenue estimates are directional (Boxleiter method)."
+ }
+}
