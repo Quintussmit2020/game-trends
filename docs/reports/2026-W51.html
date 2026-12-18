@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Trends - 2026-W51</title>
+<style>
+/* Colours live as custom properties on .report, which paints its own surface.
+   That matters: this file gets viewed inside panels and iframes that impose
+   their own background, and a page relying on the host's surface ends up with
+   dark-mode text on a light body or vice versa. .report always brings its own. */
+:root { color-scheme: light dark; }
+.report {
+  --surface:      #fcfcfb;
+  --surface-card: #ffffff;
+  --border:       #e8e7e3;
+  --border-soft:  #f0efec;
+  --ink:          #0b0b0b;
+  --ink-2:        #45443f;   /* secondary text: 8.0:1 on the light surface */
+  --ink-3:        #5c5b55;   /* tertiary / tag text: 6.0:1 */
+  --accent:       #256abf;   /* 5.26:1 on the light surface, clears 4.5:1 as link text */
+  --accent-warm:  #eb6834;
+  --accent-3:     #1baf7a;
+  --accent-4:     #eda100;
+  --muted-bar:    #a8a79f;
+  color-scheme: light;
+  background: var(--surface);
+  color: var(--ink);
+  display: block;
+  padding: 24px;
+  max-width: 1080px;
+  margin-inline: auto;
+}
+.report[data-theme="dark"] {
+  --surface:      #1a1a19;
+  --surface-card: #232322;
+  --border:       #3d3d39;
+  --border-soft:  #2c2c2a;
+  --ink:          #ffffff;
+  --ink-2:        #d6d5cb;   /* secondary text: 11.4:1 on the dark surface */
+  --ink-3:        #b9b8ad;   /* tertiary / tag text: 8.5:1 */
+  --accent:       #6ea8ea;   /* raised from #3987e5 to clear 4.5:1 as link text */
+  --accent-warm:  #f08050;
+  --accent-3:     #35c48f;
+  --accent-4:     #e0ae3c;
+  --muted-bar:    #6e6e65;
+  color-scheme: dark;
+}
+body {
+  margin: 0; padding: 0; font: 15px/1.5 system-ui, sans-serif;
+  background: #fcfcfb;
+}
+body:has(.report[data-theme="dark"]) { background: #1a1a19; }
+h1 { font-size: 26px; margin: 0 0 4px; }
+h2 { font-size: 19px; margin: 36px 0 10px; }
+.sub { color: var(--ink-2); margin-bottom: 20px; }
+.tabs { display: flex; gap: 4px; align-items: center; border-bottom: 1px solid var(--border); margin: 20px 0 24px; }
+.tabs button {
+  font: inherit; font-weight: 600; color: var(--ink-2); background: none; border: none;
+  padding: 10px 16px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px;
+}
+.tabs button[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+.panel[hidden] { display: none; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.tile { background: var(--surface-card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.tlabel { font-size: 13px; color: var(--ink-2); }
+.tvalue { font-size: 26px; font-weight: 600; margin-top: 2px; }
+.tsub { font-size: 12px; color: var(--ink-2); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th { text-align: left; color: var(--ink-2); font-weight: 600; border-bottom: 1px solid var(--border); padding: 6px 8px; }
+td { border-bottom: 1px solid var(--border-soft); padding: 6px 8px; vertical-align: top; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.hl td:first-child, tr.lane td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.badge {
+  font-size: 11px; font-weight: 600; color: var(--accent); border: 1px solid var(--accent);
+  border-radius: 4px; padding: 0 5px; margin-left: 6px; vertical-align: 1px;
+}
+.tags { color: var(--ink-3); font-size: 12.5px; }
+.ai {
+  display: inline-block; font-size: 10.5px; font-weight: 600; letter-spacing: .02em;
+  color: var(--ink-2); border: 1px solid var(--border); border-radius: 4px;
+  padding: 0 5px; margin-left: 6px; white-space: nowrap; cursor: help;
+}
+.ai-heavy { color: var(--accent-warm); border-color: var(--accent-warm); }
+.chart { margin: 8px 0 4px; }
+.chart svg { display: block; width: 100%; height: auto; }
+.note { color: var(--ink-2); font-style: italic; }
+.analysis p { max-width: 75ch; }
+.analysis p.caveat { color: var(--ink-2); font-size: 13.5px; border-left: 2px solid var(--border); padding-left: 12px; }
+.tooltip {
+  position: fixed; pointer-events: none; background: var(--surface-card); color: var(--ink);
+  border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-size: 12.5px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.28); display: none; z-index: 10;
+}
+.tooltip .v { font-weight: 600; }
+footer { margin-top: 40px; color: var(--ink-2); font-size: 12.5px; border-top: 1px solid var(--border); padding-top: 12px; }
+a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+a:hover { text-decoration-thickness: 2px; }
+.themetoggle {
+  margin-left: auto; font: inherit; font-size: 13px; font-weight: 600;
+  color: var(--ink-2); background: none; border: 1px solid var(--border);
+  border-radius: 6px; padding: 4px 10px; cursor: pointer;
+}
+.themetoggle:hover { color: var(--ink); }
+</style></head><body>
+<div class="report" id="report">
+<h1>Game Trends</h1>
+<div class="sub">Week 2026-W51 &middot; generated 2026-12-18T05:50:07Z &middot; indie lens, Steam data</div>
+
+<div class="tabs" role="tablist">
+  <button role="tab" aria-selected="true" aria-controls="tab-market" id="btn-market">Market</button>
+  <button role="tab" aria-selected="false" aria-controls="tab-vn" id="btn-vn">Visual Novels</button>
+  <button class="themetoggle" id="themetoggle" type="button">Dark</button>
+</div>
+
+<div class="panel" id="tab-market" role="tabpanel" aria-labelledby="btn-market">
+
+<div class="kpis"><div class="tile"><div class="tlabel">New releases tracked</div><div class="tvalue">11</div><div class="tsub"></div></div><div class="tile"><div class="tlabel">Indie releases</div><div class="tvalue">11</div><div class="tsub">of those tracked</div></div><div class="tile"><div class="tlabel">Top breakout</div><div class="tvalue">PBA Pro Bowling 2027</div><div class="tsub">$15k est. net</div></div><div class="tile"><div class="tlabel">Hot tag</div><div class="tvalue">Simulation</div><div class="tsub">$32k est. weight</div></div></div>
+
+<h2>Breakouts of the week</h2>
+<p class="sub">Indie releases (last 14 days) ranked by estimated net revenue.</p>
+<div id="breakoutchart" class="chart"></div>
+<table><thead><tr><th>Game</th><th>Released</th><th>Price</th><th>Team</th><th>Reviews</th>
+<th>Positive</th><th>Est. net</th><th>Top tags</th></tr></thead>
+<tbody><tr><td><a href="https://store.steampowered.com/app/4522670/" target="_blank" rel="noopener noreferrer">PBA Pro Bowling 2027</a></td><td>2026-12-17</td><td class='num'>$39.99</td><td>self published indie</td><td class='num'>20</td><td class='num'>95.0%</td><td class='num'>$15k</td><td class='tags'>Simulation, Sports</td></tr><tr><td><a href="https://store.steampowered.com/app/3992010/" target="_blank" rel="noopener noreferrer">Maximilian Spee</a></td><td>2026-12-17</td><td class='num'>$54.99</td><td>self published indie</td><td class='num'>10</td><td class='num'>20.0%</td><td class='num'>$11k</td><td class='tags'>Indie, Simulation, Strategy</td></tr><tr><td><a href="https://store.steampowered.com/app/5614750/" target="_blank" rel="noopener noreferrer">Scary Trucker</a></td><td>2026-12-17</td><td class='num'>$4.99</td><td>self published indie</td><td class='num'>66</td><td class='num'>51.5%</td><td class='num'>$6k</td><td class='tags'>Adventure, Indie, Simulation</td></tr><tr><td><a href="https://store.steampowered.com/app/5277580/" target="_blank" rel="noopener noreferrer">The Nugget</a></td><td>2026-12-17</td><td class='num'>$14.99</td><td>self published indie</td><td class='num'>12</td><td class='num'>66.7%</td><td class='num'>$3k</td><td class='tags'>Early Access, Mining, Simulation, Sandbox, Realistic</td></tr><tr><td><a href="https://store.steampowered.com/app/2423280/" target="_blank" rel="noopener noreferrer">Pirates: Rogue&#x27;s Fortune</a></td><td>2026-12-17</td><td class='num'>$12.99</td><td>self published indie</td><td class='num'>10</td><td class='num'>100.0%</td><td class='num'>$2k</td><td class='tags'>Action, Adventure, Indie</td></tr><tr><td><a href="https://store.steampowered.com/app/5346440/" target="_blank" rel="noopener noreferrer">Territory Battle</a></td><td>2026-12-17</td><td class='num'>$9.99</td><td>self published indie</td><td class='num'>12</td><td class='num'>83.3%</td><td class='num'>$2k</td><td class='tags'>Indie, Strategy</td></tr><tr><td><a href="https://store.steampowered.com/app/2826540/" target="_blank" rel="noopener noreferrer">Invaders Tower Defense Online</a></td><td>2026-12-17</td><td class='num'>$2.99</td><td>self published indie</td><td class='num'>25</td><td class='num'>92.0%</td><td class='num'>$1k</td><td class='tags'>Strategy, Tower Defense, Action RTS, 3D, Isometric</td></tr><tr><td><a href="https://store.steampowered.com/app/4909910/" target="_blank" rel="noopener noreferrer">Monotony Idle</a></td><td>2026-12-17</td><td class='num'>$2.99</td><td>self published indie</td><td class='num'>24</td><td class='num'>83.3%</td><td class='num'>$1k</td><td class='tags'>Casual, Indie, RPG, Simulation</td></tr><tr><td><a href="https://store.steampowered.com/app/4856230/" target="_blank" rel="noopener noreferrer">Solo Chudding</a></td><td>2026-12-17</td><td class='num'>$4.99</td><td>self published indie</td><td class='num'>13</td><td class='num'>84.6%</td><td class='num'>$1k</td><td class='tags'>Action, Indie</td></tr><tr><td><a href="https://store.steampowered.com/app/4454280/" target="_blank" rel="noopener noreferrer">ARCHIVIST: Tidy Up &amp; Sort</a></td><td>2026-12-17</td><td class='num'>$4.99</td><td>self published indie</td><td class='num'>11</td><td class='num'>54.5%</td><td class='num'>$1k</td><td class='tags'>Casual, Indie, Simulation, Early Access</td></tr></tbody></table>
+
+<h2>Tag momentum</h2>
+<p class="sub">Tags of successful indie releases this week, weighted by estimated net revenue.</p>
+<div id="tagchart" class="chart"></div>
+<div id='tagtrend' class='chart'></div>
+
+<h2>Most played - biggest climbers</h2>
+<div id="gainerchart" class="chart"></div>
+
+<h2>Top sellers right now</h2>
+<p class="sub">Current global top sellers (hardware excluded). Blue edge = indie.</p>
+<table><thead><tr><th>#</th><th>Game</th><th>Price</th><th>Team</th><th>Players now</th>
+<th>Positive</th></tr></thead><tbody><tr><td>1</td><td><a href="https://store.steampowered.com/app/2694490/" target="_blank" rel="noopener noreferrer">Path of Exile 2</a></td><td class='num'>$0.00</td><td>aaa or publisher</td><td class='num'>286,998</td><td class='num'>76.5%</td></tr><tr><td>2</td><td><a href="https://store.steampowered.com/app/1245620/" target="_blank" rel="noopener noreferrer">ELDEN RING</a></td><td class='num'>$59.99</td><td>aaa or publisher</td><td class='num'>19,212</td><td class='num'>93.2%</td></tr><tr><td>3</td><td><a href="https://store.steampowered.com/app/2767030/" target="_blank" rel="noopener noreferrer">Marvel Rivals</a></td><td class='num'>$0.00</td><td>aaa or publisher</td><td class='num'>62,118</td><td class='num'>74.8%</td></tr><tr><td>4</td><td><a href="https://store.steampowered.com/app/730/" target="_blank" rel="noopener noreferrer">Counter-Strike 2</a></td><td class='num'>$0.00</td><td>aaa or publisher</td><td class='num'>489,464</td><td class='num'>85.7%</td></tr><tr class=hl><td>5</td><td><a href="https://store.steampowered.com/app/236390/" target="_blank" rel="noopener noreferrer">War Thunder</a></td><td class='num'>$0.00</td><td>indie with publisher</td><td class='num'>46,831</td><td class='num'>71.2%</td></tr><tr class=hl><td>6</td><td><a href="https://store.steampowered.com/app/3393110/" target="_blank" rel="noopener noreferrer">AION 2</a></td><td class='num'>$0.00</td><td>self published indie</td><td class='num'>56,401</td><td class='num'>57.0%</td></tr><tr class=hl><td>7</td><td><a href="https://store.steampowered.com/app/230410/" target="_blank" rel="noopener noreferrer">Warframe</a></td><td class='num'>$0.00</td><td>self published indie</td><td class='num'>66,349</td><td class='num'>87.8%</td></tr><tr class=hl><td>8</td><td><a href="https://store.steampowered.com/app/5246700/" target="_blank" rel="noopener noreferrer">Defilade</a></td><td class='num'>$19.00</td><td>self published indie</td><td class='num'>10,376</td><td class='num'>-%</td></tr><tr class=hl><td>9</td><td><a href="https://store.steampowered.com/app/1086940/" target="_blank" rel="noopener noreferrer">Baldur&#x27;s Gate 3</a></td><td class='num'>$59.99</td><td>self published indie</td><td class='num'>26,973</td><td class='num'>96.8%</td></tr><tr class=hl><td>10</td><td><a href="https://store.steampowered.com/app/2406770/" target="_blank" rel="noopener noreferrer">Bodycam</a></td><td class='num'>$33.32</td><td>self published indie</td><td class='num'>2,342</td><td class='num'>81.3%</td></tr><tr><td>11</td><td><a href="https://store.steampowered.com/app/4435490/" target="_blank" rel="noopener noreferrer">Call of Duty®: Modern Warfare® 4</a></td><td class='num'>$69.99</td><td>aaa or publisher</td><td class='num'>0</td><td class='num'>67.2%</td></tr><tr><td>12</td><td><a href="https://store.steampowered.com/app/553850/" target="_blank" rel="noopener noreferrer">HELLDIVERS™ 2</a></td><td class='num'>$39.99</td><td>aaa or publisher</td><td class='num'>31,160</td><td class='num'>74.0%</td></tr><tr><td>13</td><td><a href="https://store.steampowered.com/app/1091500/" target="_blank" rel="noopener noreferrer">Cyberpunk 2077</a></td><td class='num'>$59.99</td><td>aaa or publisher</td><td class='num'>36,058</td><td class='num'>87.9%</td></tr><tr class=hl><td>14</td><td><a href="https://store.steampowered.com/app/252490/" target="_blank" rel="noopener noreferrer">Rust</a></td><td class='num'>$39.99</td><td>self published indie</td><td class='num'>55,088</td><td class='num'>87.0%</td></tr><tr><td>15</td><td><a href="https://store.steampowered.com/app/216150/" target="_blank" rel="noopener noreferrer">MapleStory</a></td><td class='num'>$0.00</td><td>aaa or publisher</td><td class='num'>17,192</td><td class='num'>60.6%</td></tr><tr class=hl><td>16</td><td><a href="https://store.steampowered.com/app/5275590/" target="_blank" rel="noopener noreferrer">Dirt Town</a></td><td class='num'>$24.99</td><td>self published indie</td><td class='num'>12,912</td><td class='num'>-%</td></tr><tr><td>17</td><td><a href="https://store.steampowered.com/app/359550/" target="_blank" rel="noopener noreferrer">Tom Clancy&#x27;s Rainbow Six Siege</a></td><td class='num'>$0.00</td><td>aaa or publisher</td><td class='num'>58,908</td><td class='num'>82.0%</td></tr><tr><td>18</td><td><a href="https://store.steampowered.com/app/2272360/" target="_blank" rel="noopener noreferrer">Warhammer 40,000: Dawn of War IV</a></td><td class='num'>$59.99</td><td>aaa or publisher</td><td class='num'>12,148</td><td class='num'>-%</td></tr><tr class=hl><td>19</td><td><a href="https://store.steampowered.com/app/4262460/" target="_blank" rel="noopener noreferrer">ROB RUN</a></td><td class='num'>$0.00</td><td>self published indie</td><td class='num'>150,858</td><td class='num'>49.7%</td></tr><tr class=hl><td>20</td><td><a href="https://store.steampowered.com/app/4078430/" target="_blank" rel="noopener noreferrer">STAR WARS: Galactic Racer™</a></td><td class='num'>$59.99</td><td>indie with publisher</td><td class='num'>1,518</td><td class='num'>91.0%</td></tr><tr><td>21</td><td><a href="https://store.steampowered.com/app/2288340/" target="_blank" rel="noopener noreferrer">ACE COMBAT 8: WINGS OF THEVE</a></td><td class='num'>$69.99</td><td>aaa or publisher</td><td class='num'>4,791</td><td class='num'>-%</td></tr><tr><td>22</td><td><a href="https://store.steampowered.com/app/1174180/" target="_blank" rel="noopener noreferrer">Red Dead Redemption 2</a></td><td class='num'>$59.99</td><td>aaa or publisher</td><td class='num'>32,857</td><td class='num'>92.8%</td></tr><tr><td>23</td><td><a href="https://store.steampowered.com/app/3764200/" target="_blank" rel="noopener noreferrer">Resident Evil Requiem</a></td><td class='num'>$69.99</td><td>aaa or publisher</td><td class='num'>4,510</td><td class='num'>-%</td></tr><tr class=hl><td>24</td><td><a href="https://store.steampowered.com/app/3065800/" target="_blank" rel="noopener noreferrer">Marathon</a></td><td class='num'>$39.99</td><td>self published indie</td><td class='num'>14,206</td><td class='num'>86.0%</td></tr><tr><td>25</td><td><a href="https://store.steampowered.com/app/3321460/" target="_blank" rel="noopener noreferrer">Crimson Desert Enhanced</a></td><td class='num'>$69.99</td><td>aaa or publisher</td><td class='num'>8,494</td><td class='num'>-%</td></tr></tbody></table>
+
+<h2>What this means</h2>
+<div class="analysis"><p>The breakout of the week is <strong>PBA Pro Bowling 2027</strong> from a self-published team, released 2026-12-17 at $39.99. It has 20 reviews (95.0% positive), which points to roughly $15k net revenue on the standard reviews-to-sales heuristic. Its defining tags: Simulation, Sports.</p><p>Among indie releases that gained real traction this week, the tags carrying the most estimated revenue are: <strong>Simulation, Indie, Sports, Strategy, Adventure</strong>. Watch how these shift week over week - sustained climbs are the signal that a niche is heating up, single-week spikes usually just mean one hit game.</p><p>2 self-published releases cleared an estimated $10k net in their launch window: PBA Pro Bowling 2027, Maximilian Spee. These are the games worth studying - they won without publisher marketing muscle.</p><p>Method note: revenue figures are estimates derived from public review counts (reviews x 35 x price x 0.55) and should be read as order-of-magnitude signals, not accounting. Team classification is inferred from developer/publisher records.</p></div>
+
+</div>
+
+<div class="panel" id="tab-vn" role="tabpanel" aria-labelledby="btn-vn" hidden>
+
+<div class="kpis"><div class="tile"><div class="tlabel">Horror x point-and-click</div><div class="tvalue">47</div><div class="tsub">of 446 VNs do both</div></div><div class="tile"><div class="tlabel">Median reviews, that overlap</div><div class="tvalue">3,071</div><div class="tsub">vs 1,902 lane, 1,809 all VNs</div></div><div class="tile"><div class="tlabel">VN releases tracked</div><div class="tvalue">0</div><div class="tsub">last 30 days</div></div><div class="tile"><div class="tlabel">Proven titles</div><div class="tvalue">0</div><div class="tsub">500+ reviews</div></div></div>
+
+<h2>The hybrid lane</h2>
+<p class="sub">Horror / psychological, point-and-click / puzzle, and mystery / detective VNs -
+the clusters that out-perform pure romance among visible titles. Watchlist by review count.</p>
+<p class='note'>No lane titles in this week's sample.</p>
+
+<h2>What performs</h2>
+<p class="sub">Every cluster measured only on VNs with 500+ reviews, so this reflects
+titles that found an audience rather than everything that shipped. Sorted by how well
+players rate them.</p>
+<p class='note'>Proven-title data appears once the collector has run with the proven-titles sweep enabled.</p>
+
+<h2>Proven titles</h2>
+<p class="sub">The 500+ review set, most-reviewed first.</p>
+
+
+<h2>Tags that over-index among lane winners</h2>
+<p class="sub">Within the lane, how much more often a tag appears on titles doing at least
+2x the lane's median reviews. Above 1.0 means over-represented among the winners.</p>
+<div id="liftchart" class="chart"></div>
+<table><thead><tr><th>Tag</th><th>Lift</th><th>On winners</th><th>In lane</th></tr></thead>
+<tbody><tr><td>Episodic</td><td class='num'>1.80x</td><td class='num'>7</td><td class='num'>12</td></tr><tr><td>Memes</td><td class='num'>1.80x</td><td class='num'>14</td><td class='num'>24</td></tr><tr><td>Great Soundtrack</td><td class='num'>1.67x</td><td class='num'>39</td><td class='num'>72</td></tr><tr><td>Strategy</td><td class='num'>1.66x</td><td class='num'>7</td><td class='num'>13</td></tr><tr><td>Retro</td><td class='num'>1.54x</td><td class='num'>6</td><td class='num'>12</td></tr><tr><td>Conversation</td><td class='num'>1.49x</td><td class='num'>13</td><td class='num'>27</td></tr><tr><td>Pixel Graphics</td><td class='num'>1.45x</td><td class='num'>16</td><td class='num'>34</td></tr><tr><td>Psychological</td><td class='num'>1.45x</td><td class='num'>15</td><td class='num'>32</td></tr><tr><td>Detective</td><td class='num'>1.43x</td><td class='num'>24</td><td class='num'>52</td></tr><tr><td>Mature</td><td class='num'>1.41x</td><td class='num'>16</td><td class='num'>35</td></tr><tr><td>Text-Based</td><td class='num'>1.38x</td><td class='num'>13</td><td class='num'>29</td></tr><tr><td>Funny</td><td class='num'>1.32x</td><td class='num'>18</td><td class='num'>42</td></tr><tr><td>Dark Comedy</td><td class='num'>1.32x</td><td class='num'>6</td><td class='num'>14</td></tr><tr><td>Immersive Sim</td><td class='num'>1.32x</td><td class='num'>6</td><td class='num'>14</td></tr></tbody></table>
+
+<h2>Sub-genre clusters</h2>
+<p class="sub">Share of the visible VN market, with this week's new releases per cluster.
+Highlighted rows are the lane.</p>
+<table><thead><tr><th>Cluster</th><th>Share</th><th>Median reviews</th><th>Titles &gt;1k reviews</th>
+<th>Median price</th><th>New this week</th></tr></thead><tbody><tr class=''><td>Slice of life / cozy</td><td class='num'>62.6%</td><td class='num'>1,501</td><td class='num'>164</td><td class='num'>$14.99</td><td class='num'>0</td></tr><tr class=''><td>Choice-driven branching</td><td class='num'>54.7%</td><td class='num'>1,809</td><td class='num'>147</td><td class='num'>$15.99</td><td class='num'>0</td></tr><tr class=''><td>Romance / dating sim</td><td class='num'>47.5%</td><td class='num'>1,507</td><td class='num'>130</td><td class='num'>$19.49</td><td class='num'>0</td></tr><tr class=''><td>Adult (explicit)</td><td class='num'>37.9%</td><td class='num'>1,905</td><td class='num'>118</td><td class='num'>$19.99</td><td class='num'>0</td></tr><tr class='lane'><td>Horror / psychological <span class=badge>lane</span></td><td class='num'>33.6%</td><td class='num'>2,221</td><td class='num'>104</td><td class='num'>$14.99</td><td class='num'>0</td></tr><tr class=''><td>Interactive fiction / text</td><td class='num'>31.6%</td><td class='num'>1,656</td><td class='num'>82</td><td class='num'>$14.99</td><td class='num'>0</td></tr><tr class='lane'><td>Mystery / detective <span class=badge>lane</span></td><td class='num'>29.1%</td><td class='num'>1,910</td><td class='num'>91</td><td class='num'>$17.99</td><td class='num'>0</td></tr><tr class=''><td>RPG hybrid</td><td class='num'>28.7%</td><td class='num'>1,454</td><td class='num'>78</td><td class='num'>$19.99</td><td class='num'>0</td></tr><tr class=''><td>Sim / management hybrid</td><td class='num'>26.7%</td><td class='num'>1,753</td><td class='num'>73</td><td class='num'>$14.99</td><td class='num'>0</td></tr><tr class='lane'><td>Point &amp; click / puzzle <span class=badge>lane</span></td><td class='num'>23.5%</td><td class='num'>2,157</td><td class='num'>69</td><td class='num'>$14.99</td><td class='num'>0</td></tr><tr class=''><td>LGBTQ+ / queer narrative</td><td class='num'>22.6%</td><td class='num'>1,084</td><td class='num'>52</td><td class='num'>$14.99</td><td class='num'>0</td></tr><tr class=''><td>Sci-fi / cyberpunk</td><td class='num'>12.8%</td><td class='num'>1,851</td><td class='num'>39</td><td class='num'>$19.99</td><td class='num'>0</td></tr></tbody></table>
+
+<h2>VN releases in the window</h2>
+<p class='note'>No VN releases with review traction in the window. VNs release in a slower rhythm than the wider market, so quiet weeks are normal.</p>
+
+<h2>Reading this</h2>
+<div class="analysis">
+<p>The VN tag space has a spine that is not a differentiator: Story Rich, Singleplayer,
+Anime and Adventure sit on two thirds to three quarters of everything tagged Visual Novel.
+The sub-genre lives in what comes after those, and most VNs stack three or four clusters
+at once rather than picking one.</p>
+
+<p><strong>The lane.</strong> Of 446 visible VNs,
+47 carry both horror/psychological and point-and-click/puzzle tags.
+That overlap has a median of 3,071 reviews against
+1,902 for the broader lane and
+1,809 across all visible VNs. Company in that space:
+NEEDY STREAMER OVERLOAD, What Remains of Edith Finch, Firework, The Walking Dead: The Telltale Definitive Series, Danganronpa: Trigger Happy Havoc, The Coffin of Andy and Leyley.</p>
+
+<p><strong>What travels with the winners.</strong> Inside the lane, the tags that over-index
+among titles doing at least twice the lane median are shown in the lift table - Great Soundtrack,
+Atmospheric, Detective, Psychological and Point &amp; Click lead, with Episodic and Dark Comedy
+appearing far more often than their share of the lane would predict. Pixel Graphics over-indexing
+is worth noting for scope: it is not a penalty at this end of the market.</p>
+
+<p class="caveat">Survivorship-biased: only VNs with public SteamSpy data appear, so medians describe commercially visible VNs, not the full catalogue. Most VNs on Steam never reach these numbers.</p>
+</div>
+
+</div>
+
+<footer>game-trends &middot; public Steam data (charts, store, reviews) + SteamSpy &middot;
+revenue estimated via review-count heuristic &middot; built by Claude, weekly on Fridays</footer>
+<div class="tooltip" id="tt"></div>
+</div>
+<script>
+const DATA = {"week": "2026-W51", "breakouts": [{"appid": 4522670, "name": "PBA Pro Bowling 2027", "release_date": "2026-12-17", "price_usd": 39.99, "team_class": "self_published_indie", "tags": ["Simulation", "Sports"], "total_reviews": 20, "pct_positive": 95.0, "est_net_usd": 15396, "ccu_now": 255}, {"appid": 3992010, "name": "Maximilian Spee", "release_date": "2026-12-17", "price_usd": 54.99, "team_class": "self_published_indie", "tags": ["Indie", "Simulation", "Strategy"], "total_reviews": 10, "pct_positive": 20.0, "est_net_usd": 10585, "ccu_now": 0}, {"appid": 5614750, "name": "Scary Trucker", "release_date": "2026-12-17", "price_usd": 4.99, "team_class": "self_published_indie", "tags": ["Adventure", "Indie", "Simulation"], "total_reviews": 66, "pct_positive": 51.5, "est_net_usd": 6339, "ccu_now": 94}, {"appid": 5277580, "name": "The Nugget", "release_date": "2026-12-17", "price_usd": 14.99, "team_class": "self_published_indie", "tags": ["Early Access", "Mining", "Simulation", "Sandbox", "Realistic", "Open World", "Economy", "Automobile Sim", "Driving", "Resource Management"], "total_reviews": 12, "pct_positive": 66.7, "est_net_usd": 3462, "ccu_now": 0}, {"appid": 2423280, "name": "Pirates: Rogue's Fortune", "release_date": "2026-12-17", "price_usd": 12.99, "team_class": "self_published_indie", "tags": ["Action", "Adventure", "Indie"], "total_reviews": 10, "pct_positive": 100.0, "est_net_usd": 2500, "ccu_now": 0}, {"appid": 5346440, "name": "Territory Battle", "release_date": "2026-12-17", "price_usd": 9.99, "team_class": "self_published_indie", "tags": ["Indie", "Strategy"], "total_reviews": 12, "pct_positive": 83.3, "est_net_usd": 2307, "ccu_now": 127}, {"appid": 2826540, "name": "Invaders Tower Defense Online", "release_date": "2026-12-17", "price_usd": 2.99, "team_class": "self_published_indie", "tags": ["Strategy", "Tower Defense", "Action RTS", "3D", "Isometric", "Early Access", "Indie", "Building", "Futuristic", "Class-Based"], "total_reviews": 25, "pct_positive": 92.0, "est_net_usd": 1438, "ccu_now": 0}, {"appid": 4909910, "name": "Monotony Idle", "release_date": "2026-12-17", "price_usd": 2.99, "team_class": "self_published_indie", "tags": ["Casual", "Indie", "RPG", "Simulation"], "total_reviews": 24, "pct_positive": 83.3, "est_net_usd": 1381, "ccu_now": 5}, {"appid": 4856230, "name": "Solo Chudding", "release_date": "2026-12-17", "price_usd": 4.99, "team_class": "self_published_indie", "tags": ["Action", "Indie"], "total_reviews": 13, "pct_positive": 84.6, "est_net_usd": 1248, "ccu_now": 14}, {"appid": 4454280, "name": "ARCHIVIST: Tidy Up & Sort", "release_date": "2026-12-17", "price_usd": 4.99, "team_class": "self_published_indie", "tags": ["Casual", "Indie", "Simulation", "Early Access"], "total_reviews": 11, "pct_positive": 54.5, "est_net_usd": 1056, "ccu_now": 12}], "tags": [{"tag": "Simulation", "weight_usd": 32320}, {"tag": "Indie", "weight_usd": 16924}, {"tag": "Sports", "weight_usd": 15396}, {"tag": "Strategy", "weight_usd": 10585}, {"tag": "Adventure", "weight_usd": 6339}], "gainers": [{"rank": 99, "appid": 534380, "last_week_rank": 187, "peak_in_game": 22481, "delta": 88, "name": "Dying Light 2 Stay Human: Reloaded Edition"}, {"rank": 4, "appid": 2694490, "last_week_rank": 57, "peak_in_game": 524868, "delta": 53, "name": "Path of Exile 2"}, {"rank": 75, "appid": 2399830, "last_week_rank": 114, "peak_in_game": 31953, "delta": 39, "name": "ARK: Survival Ascended"}, {"rank": 35, "appid": 1623730, "last_week_rank": 71, "peak_in_game": 67422, "delta": 36, "name": "Palworld"}, {"rank": 22, "appid": 1030300, "last_week_rank": 46, "peak_in_game": 53964, "delta": 24, "name": "Hollow Knight: Silksong"}, {"rank": 54, "appid": 2246340, "last_week_rank": 76, "peak_in_game": 38242, "delta": 22, "name": "Monster Hunter Wilds"}, {"rank": 65, "appid": 261550, "last_week_rank": 85, "peak_in_game": 40959, "delta": 20, "name": "Mount & Blade II: Bannerlord"}, {"rank": 32, "appid": 284160, "last_week_rank": 50, "peak_in_game": 31118, "delta": 18, "name": "BeamNG.drive"}], "history_weeks": ["2026-W33", "2026-W34", "2026-W38", "2026-W39", "2026-W40", "2026-W41", "2026-W43", "2026-W44", "2026-W45", "2026-W46", "2026-W47", "2026-W48", "2026-W50", "2026-W51"], "history_tags": {"Simulation": {"2026-W33": 467269, "2026-W34": 810156, "2026-W38": 600274, "2026-W39": 54165, "2026-W40": 174892, "2026-W43": 521694, "2026-W47": 250000, "2026-W48": 48753, "2026-W50": 424438, "2026-W51": 32320}, "Indie": {"2026-W33": 333826, "2026-W34": 899193, "2026-W38": 329627, "2026-W39": 259830, "2026-W40": 108497, "2026-W41": 810047, "2026-W48": 93888, "2026-W50": 185945, "2026-W51": 16924}, "Strategy": {"2026-W33": 269656, "2026-W34": 301273, "2026-W38": 850593, "2026-W39": 223852, "2026-W40": 256059, "2026-W41": 256055, "2026-W43": 384144, "2026-W46": 270394, "2026-W47": 282708, "2026-W48": 33761, "2026-W50": 296319, "2026-W51": 10585}, "Adventure": {"2026-W33": 184917, "2026-W38": 567110, "2026-W39": 34152, "2026-W40": 45393, "2026-W41": 543838, "2026-W43": 286677, "2026-W45": 22255, "2026-W48": 5386, "2026-W50": 42224, "2026-W51": 6339}, "Early Access": {"2026-W33": 130139, "2026-W34": 548687, "2026-W38": 444019, "2026-W39": 26350, "2026-W43": 486310, "2026-W44": 126722, "2026-W45": 22255, "2026-W48": 13561, "2026-W50": 123145}, "RPG": {"2026-W33": 126825, "2026-W34": 301905, "2026-W38": 860821, "2026-W39": 18073, "2026-W40": 292426, "2026-W41": 266209, "2026-W43": 469923, "2026-W46": 250000}, "Action": {"2026-W33": 123320, "2026-W34": 848495, "2026-W38": 629274, "2026-W39": 217594, "2026-W40": 319093, "2026-W41": 799893, "2026-W43": 469923, "2026-W44": 135724, "2026-W48": 13465}, "Casual": {"2026-W33": 24522, "2026-W34": 283823, "2026-W39": 36754, "2026-W43": 194379, "2026-W48": 88502, "2026-W50": 171136}, "Massively Multiplayer": {"2026-W34": 250000}, "VR": {"2026-W38": 250000}, "Racing": {"2026-W40": 89494}, "Sports": {"2026-W40": 89494, "2026-W50": 234885, "2026-W51": 15396}, "Music": {"2026-W41": 250000}, "Rhythm": {"2026-W41": 250000}, "Bullet Hell": {"2026-W41": 250000}, "Resource Management": {"2026-W43": 158995, "2026-W47": 250000}, "Flight": {"2026-W44": 126722}, "Vehicular Combat": {"2026-W44": 126722}, "Combat": {"2026-W44": 126722}, "War": {"2026-W44": 126722}, "Modern": {"2026-W44": 126722}, "Military": {"2026-W44": 126722}, "Exploration": {"2026-W45": 22255}, "Character Customization": {"2026-W45": 22255}, "Sandbox": {"2026-W45": 22255}, "Open World Survival Craft": {"2026-W45": 22255}, "Pixel Graphics": {"2026-W45": 22255}, "Agriculture": {"2026-W45": 22255}, "Rogue-like": {"2026-W46": 250000}, "Fantasy": {"2026-W46": 250000}, "Roguelike Deckbuilder": {"2026-W46": 250000}, "Rogue-lite": {"2026-W46": 250000}, "Card Game": {"2026-W46": 250000}, "Deckbuilding": {"2026-W46": 250000}, "Management": {"2026-W47": 250000}, "Base-Building": {"2026-W47": 250000}, "Building": {"2026-W47": 250000}, "City Builder": {"2026-W47": 250000}, "Economy": {"2026-W47": 250000}, "Free To Play": {"2026-W50": 116415}}, "lift": [{"tag": "Episodic", "lift": 1.8, "top_count": 7, "lane_count": 12, "excess": 0.8}, {"tag": "Memes", "lift": 1.8, "top_count": 14, "lane_count": 24, "excess": 0.8}, {"tag": "Great Soundtrack", "lift": 1.67, "top_count": 39, "lane_count": 72, "excess": 0.67}, {"tag": "Strategy", "lift": 1.66, "top_count": 7, "lane_count": 13, "excess": 0.66}, {"tag": "Retro", "lift": 1.54, "top_count": 6, "lane_count": 12, "excess": 0.54}, {"tag": "Conversation", "lift": 1.49, "top_count": 13, "lane_count": 27, "excess": 0.49}, {"tag": "Pixel Graphics", "lift": 1.45, "top_count": 16, "lane_count": 34, "excess": 0.45}, {"tag": "Psychological", "lift": 1.45, "top_count": 15, "lane_count": 32, "excess": 0.45}, {"tag": "Detective", "lift": 1.43, "top_count": 24, "lane_count": 52, "excess": 0.43}, {"tag": "Mature", "lift": 1.41, "top_count": 16, "lane_count": 35, "excess": 0.41}, {"tag": "Text-Based", "lift": 1.38, "top_count": 13, "lane_count": 29, "excess": 0.38}, {"tag": "Funny", "lift": 1.32, "top_count": 18, "lane_count": 42, "excess": 0.32}, {"tag": "Dark Comedy", "lift": 1.32, "top_count": 6, "lane_count": 14, "excess": 0.32}, {"tag": "Immersive Sim", "lift": 1.32, "top_count": 6, "lane_count": 14, "excess": 0.32}], "proven": [], "vn_clusters": [{"cluster": "Slice of life / cozy", "share_pct": 62.6, "median_reviews": 1501, "lane": false}, {"cluster": "Choice-driven branching", "share_pct": 54.7, "median_reviews": 1809, "lane": false}, {"cluster": "Romance / dating sim", "share_pct": 47.5, "median_reviews": 1507, "lane": false}, {"cluster": "Adult (explicit)", "share_pct": 37.9, "median_reviews": 1905, "lane": false}, {"cluster": "Horror / psychological", "share_pct": 33.6, "median_reviews": 2221, "lane": true}, {"cluster": "Interactive fiction / text", "share_pct": 31.6, "median_reviews": 1656, "lane": false}, {"cluster": "Mystery / detective", "share_pct": 29.1, "median_reviews": 1910, "lane": true}, {"cluster": "RPG hybrid", "share_pct": 28.7, "median_reviews": 1454, "lane": false}, {"cluster": "Sim / management hybrid", "share_pct": 26.7, "median_reviews": 1753, "lane": false}, {"cluster": "Point & click / puzzle", "share_pct": 23.5, "median_reviews": 2157, "lane": true}, {"cluster": "LGBTQ+ / queer narrative", "share_pct": 22.6, "median_reviews": 1084, "lane": false}, {"cluster": "Sci-fi / cyberpunk", "share_pct": 12.8, "median_reviews": 1851, "lane": false}]};
+const report = document.getElementById('report');
+const themeBtn = document.getElementById('themetoggle');
+
+// Chart colours are read back off the live CSS variables rather than hard-coded,
+// so the SVGs can never disagree with the stylesheet.
+let C = {};
+function readTheme() {
+  const s = getComputedStyle(report);
+  const v = n => s.getPropertyValue(n).trim();
+  C = { accent: v('--accent'), warm: v('--accent-warm'), third: v('--accent-3'),
+        fourth: v('--accent-4'), ink: v('--ink'), sub: v('--ink-2'),
+        grid: v('--border-soft'), surface: v('--surface'), muted: v('--muted-bar') };
+}
+function isDark() { return report.getAttribute('data-theme') === 'dark'; }
+function setTheme(mode) {
+  if (mode === 'dark') report.setAttribute('data-theme', 'dark');
+  else report.removeAttribute('data-theme');
+  themeBtn.textContent = mode === 'dark' ? 'Light' : 'Dark';
+  readTheme();
+  drawCharts();
+}
+themeBtn.addEventListener('click', () => setTheme(isDark() ? 'light' : 'dark'));
+
+// tabs
+const tabs = [['btn-market','tab-market'], ['btn-vn','tab-vn']];
+tabs.forEach(([b, p]) => document.getElementById(b).addEventListener('click', () => {
+  tabs.forEach(([bb, pp]) => {
+    const on = bb === b;
+    document.getElementById(bb).setAttribute('aria-selected', on ? 'true' : 'false');
+    document.getElementById(pp).hidden = !on;
+  });
+}));
+
+const tt = document.getElementById('tt');
+function showTT(e, valueText, labelText) {
+  tt.textContent = '';
+  const v = document.createElement('span');
+  v.className = 'v'; v.textContent = valueText;
+  tt.appendChild(v);
+  tt.appendChild(document.createTextNode(' \u00b7 ' + labelText));
+  tt.style.display = 'block';
+  tt.style.left = Math.min(e.clientX + 14, innerWidth - 240) + 'px';
+  tt.style.top = (e.clientY + 14) + 'px';
+}
+function hideTT() { tt.style.display = 'none'; }
+function fmtUsd(n) {
+  if (n >= 1e6) return '$' + (n/1e6).toFixed(1) + 'M';
+  if (n >= 1e3) return '$' + Math.round(n/1e3) + 'k';
+  return '$' + Math.round(n);
+}
+function hbar(el, items, valueKey, labelKey, fmt, colorFn) {
+  if (!el || !items.length) return;
+  el.textContent = '';
+  const W = 1040, rowH = 30, pad = 4, labelW = 260, valueW = 120;
+  const H = items.length * rowH + pad * 2;
+  const max = Math.max(...items.map(d => d[valueKey]), 1);
+  const bw = W - labelW - valueW - 20;
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(svgNS, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.setAttribute('role', 'img');
+  items.forEach((d, i) => {
+    const y = pad + i * rowH, w = Math.max(2, d[valueKey] / max * bw), bh = 18;
+    const label = document.createElementNS(svgNS, 'text');
+    label.setAttribute('x', labelW - 8); label.setAttribute('y', y + 14);
+    label.setAttribute('text-anchor', 'end'); label.setAttribute('font-size', '12.5');
+    label.setAttribute('fill', C.ink);
+    const raw = String(d[labelKey]);
+    label.textContent = raw.length > 34 ? raw.slice(0, 33) + '\u2026' : raw;
+    svg.appendChild(label);
+    const bar = document.createElementNS(svgNS, 'path');
+    bar.setAttribute('d', `M${labelW} ${y} h${Math.max(0, w-4)} a4 4 0 0 1 4 4 v${bh-8} a4 4 0 0 1 -4 4 h-${Math.max(0, w-4)} z`);
+    bar.setAttribute('fill', colorFn ? colorFn(d) : C.accent);
+    bar.addEventListener('pointermove', e => showTT(e, fmt(d[valueKey]), raw));
+    bar.addEventListener('pointerleave', hideTT);
+    svg.appendChild(bar);
+    const val = document.createElementNS(svgNS, 'text');
+    val.setAttribute('x', labelW + w + 8); val.setAttribute('y', y + 14);
+    val.setAttribute('font-size', '12'); val.setAttribute('fill', C.sub);
+    val.textContent = fmt(d[valueKey]);
+    svg.appendChild(val);
+  });
+  el.appendChild(svg);
+}
+
+function drawCharts() {
+hbar(document.getElementById('breakoutchart'), DATA.breakouts, 'est_net_usd', 'name', fmtUsd);
+hbar(document.getElementById('tagchart'), DATA.tags, 'weight_usd', 'tag', fmtUsd);
+hbar(document.getElementById('gainerchart'),
+  DATA.gainers.map(g => ({ name: `${g.name} (#${g.last_week_rank} \u2192 #${g.rank})`, delta: g.delta }))
+    .filter(g => g.delta > 0), 'delta', 'name', v => '+' + v + ' ranks');
+
+// VN tab charts
+hbar(document.getElementById('liftchart'), DATA.lift, 'excess', 'tag',
+  v => '+' + Math.round(v * 100) + '% vs lane');
+hbar(document.getElementById('provenchart'), DATA.proven, 'reviews', 'cluster',
+  v => v.toLocaleString(), d => d.lane ? C.accent : C.muted);
+
+const trendEl = document.getElementById('tagtrend');
+if (trendEl && DATA.history_weeks.length > 1) {
+  const W = 1040, H = 260, padL = 60, padR = 160, padY = 24;
+  const weeks = DATA.history_weeks;
+  const series = Object.entries(DATA.history_tags)
+    .map(([tag, byWeek]) => ({ tag, pts: weeks.map(w => byWeek[w] ?? null) }))
+    .filter(s => s.pts.filter(v => v !== null).length > 1).slice(0, 4);
+  const max = Math.max(...series.flatMap(s => s.pts.filter(v => v !== null)), 1);
+  const x = i => padL + i * (W - padL - padR) / Math.max(1, weeks.length - 1);
+  const y = v => H - padY - v / max * (H - padY * 2);
+  const hues = [C.accent, C.warm, C.third, C.fourth];
+  let s = `<svg viewBox="0 0 ${W} ${H}">`;
+  weeks.forEach((w, i) => {
+    s += `<line x1="${x(i)}" y1="${padY}" x2="${x(i)}" y2="${H - padY}" stroke="${C.grid}"/>`;
+    s += `<text x="${x(i)}" y="${H - 6}" font-size="11" fill="${C.sub}" text-anchor="middle">${w}</text>`;
+  });
+  series.forEach((sr, si) => {
+    const pts = sr.pts.map((v, i) => v === null ? null : `${x(i)},${y(v)}`).filter(Boolean);
+    s += `<polyline points="${pts.join(' ')}" fill="none" stroke="${hues[si]}" stroke-width="2" stroke-linejoin="round"/>`;
+    const last = sr.pts.length - 1;
+    if (sr.pts[last] !== null) {
+      s += `<circle cx="${x(last)}" cy="${y(sr.pts[last])}" r="4" fill="${hues[si]}" stroke="${C.surface}" stroke-width="2"/>`;
+      s += `<text x="${x(last) + 10}" y="${y(sr.pts[last]) + 4}" font-size="12" fill="${C.ink}">${sr.tag}</text>`;
+    }
+  });
+  s += '</svg>';
+  trendEl.innerHTML = s;
+}
+}
+
+// Start from the viewer's preference, then let the toggle take over. Following the
+// system setting live matters when a host panel switches theme under us.
+const mq = matchMedia('(prefers-color-scheme: dark)');
+let manual = false;
+setTheme(mq.matches ? 'dark' : 'light');
+themeBtn.addEventListener('click', () => { manual = true; });
+mq.addEventListener('change', e => { if (!manual) setTheme(e.matches ? 'dark' : 'light'); });
+</script>
+</body></html>
