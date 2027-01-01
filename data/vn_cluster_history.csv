@@ -167,3 +167,15 @@ week,cluster,count,share_pct,median_reviews,over_1k_reviews,median_price_usd,rel
 2026-W51,"Sim / management hybrid",27,13.4,497,7,17.99,9
 2026-W51,"LGBTQ+ / queer narrative",24,11.9,2696,11,24.99,2
 2026-W51,"Sci-fi / cyberpunk",15,7.4,4280,8,27.49,3
+2026-W53,"Choice-driven branching",63,31.5,4980,34,24.99,11
+2026-W53,"Slice of life / cozy",49,24.5,4557,22,19.99,12
+2026-W53,"Horror / psychological",44,22.0,9261,25,19.99,6
+2026-W53,"Mystery / detective",39,19.5,3792,20,22.49,8
+2026-W53,"Point & click / puzzle",38,19.0,5184,20,19.99,6
+2026-W53,"RPG hybrid",37,18.5,4559,20,22.99,5
+2026-W53,"Romance / dating sim",36,18.0,5188,20,23.99,6
+2026-W53,"Adult (explicit)",36,18.0,5358,20,27.49,6
+2026-W53,"Interactive fiction / text",35,17.5,3174,17,19.99,9
+2026-W53,"Sim / management hybrid",25,12.5,3136,11,19.99,6
+2026-W53,"LGBTQ+ / queer narrative",23,11.5,3001,9,27.99,3
+2026-W53,"Sci-fi / cyberpunk",15,7.5,3397,9,27.49,4
