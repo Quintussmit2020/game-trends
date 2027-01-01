@@ -1,0 +1,1768 @@
+{
+ "week": "2026-W53",
+ "top_sellers": [
+  {
+   "appid": 2694490,
+   "name": "Path of Exile 2",
+   "release_date": "2026-12-11",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "Grinding Gear Games"
+   ],
+   "publishers": [
+    "Grinding Gear Games"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Massively Multiplayer",
+    "RPG",
+    "Free To Play"
+   ],
+   "tags": [
+    "Action RPG",
+    "Hack and Slash",
+    "RPG",
+    "Loot",
+    "Isometric",
+    "MMORPG",
+    "Souls-like",
+    "Dark Fantasy",
+    "Multiplayer",
+    "Dungeon Crawler"
+   ],
+   "total_reviews": 264890,
+   "positive_reviews": 203653,
+   "review_score_desc": null,
+   "pct_positive": 76.9,
+   "est_sales": 9271150,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "20,000,000 .. 50,000,000",
+   "ccu_now": 258399
+  },
+  {
+   "appid": 2767030,
+   "name": "Marvel Rivals",
+   "release_date": "2024-12-05",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "NetEase Games"
+   ],
+   "publishers": [
+    "NetEase Games"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Massively Multiplayer",
+    "Racing",
+    "RPG",
+    "Strategy",
+    "Free To Play"
+   ],
+   "tags": [
+    "Free to Play",
+    "Multiplayer",
+    "Hero Shooter",
+    "Third-Person Shooter",
+    "Superhero",
+    "Sexual Content",
+    "PvP",
+    "Action",
+    "Team-Based",
+    "Competitive"
+   ],
+   "total_reviews": 434764,
+   "positive_reviews": 324958,
+   "review_score_desc": null,
+   "pct_positive": 74.7,
+   "est_sales": 15216740,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "50,000,000 .. 100,000,000",
+   "ccu_now": 74527
+  },
+  {
+   "appid": 359550,
+   "name": "Tom Clancy's Rainbow Six Siege",
+   "release_date": "2015-12-01",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "Ubisoft Montreal"
+   ],
+   "publishers": [
+    "Ubisoft"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Free To Play"
+   ],
+   "tags": [
+    "FPS",
+    "PvP",
+    "Multiplayer",
+    "Shooter",
+    "Tactical",
+    "eSports",
+    "Competitive",
+    "Online Co-Op",
+    "Action",
+    "Hero Shooter"
+   ],
+   "total_reviews": 1585283,
+   "positive_reviews": 1299399,
+   "review_score_desc": null,
+   "pct_positive": 82.0,
+   "est_sales": 55484905,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "20,000,000 .. 50,000,000",
+   "ccu_now": 63326
+  },
+  {
+   "appid": 730,
+   "name": "Counter-Strike 2",
+   "release_date": "2012-08-21",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "Valve"
+   ],
+   "publishers": [
+    "Valve"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Free To Play"
+   ],
+   "tags": [
+    "FPS",
+    "Shooter",
+    "Multiplayer",
+    "Competitive",
+    "Action",
+    "Team-Based",
+    "eSports",
+    "Tactical",
+    "First-Person",
+    "PvP"
+   ],
+   "total_reviews": 10044834,
+   "positive_reviews": 8609366,
+   "review_score_desc": null,
+   "pct_positive": 85.7,
+   "est_sales": 351569190,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "200,000,000 .. 500,000,000",
+   "ccu_now": 497332
+  },
+  {
+   "appid": 236390,
+   "name": "War Thunder",
+   "release_date": "2013-08-15",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "Gaijin Entertainment"
+   ],
+   "publishers": [
+    "Gaijin Network Ltd"
+   ],
+   "team_class": "indie_with_publisher",
+   "genres": [
+    "Action",
+    "Massively Multiplayer",
+    "Simulation",
+    "Free To Play"
+   ],
+   "tags": [
+    "Free to Play",
+    "Vehicular Combat",
+    "Simulation",
+    "Action",
+    "Combat",
+    "Flight",
+    "VR",
+    "World War II",
+    "War",
+    "Military"
+   ],
+   "total_reviews": 817970,
+   "positive_reviews": 582510,
+   "review_score_desc": null,
+   "pct_positive": 71.2,
+   "est_sales": 28628950,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "20,000,000 .. 50,000,000",
+   "ccu_now": 55677
+  },
+  {
+   "appid": 230410,
+   "name": "Warframe",
+   "release_date": "2013-03-25",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "Digital Extremes"
+   ],
+   "publishers": [
+    "Digital Extremes"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "RPG",
+    "Free To Play"
+   ],
+   "tags": [
+    "Free to Play",
+    "Looter Shooter",
+    "Action RPG",
+    "Third-Person Shooter",
+    "Action",
+    "RPG",
+    "Third Person",
+    "Massively Multiplayer",
+    "Online Co-Op",
+    "Character Customization"
+   ],
+   "total_reviews": 688476,
+   "positive_reviews": 604852,
+   "review_score_desc": null,
+   "pct_positive": 87.9,
+   "est_sales": 24096660,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "50,000,000 .. 100,000,000",
+   "ccu_now": 56787
+  },
+  {
+   "appid": 3932890,
+   "name": "Escape from Tarkov",
+   "release_date": "2025-11-15",
+   "price_usd": 49.99,
+   "is_free": false,
+   "developers": [
+    "Battlestate Games"
+   ],
+   "publishers": [
+    "Battlestate Games"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "Massively Multiplayer",
+    "RPG",
+    "Simulation"
+   ],
+   "tags": [
+    "Action",
+    "Massively Multiplayer",
+    "RPG",
+    "Simulation"
+   ],
+   "total_reviews": 65032,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 2276120,
+   "est_gross_usd": 113783238,
+   "est_net_usd": 62580781,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 35004
+  },
+  {
+   "appid": 1245620,
+   "name": "ELDEN RING",
+   "release_date": "2022-02-24",
+   "price_usd": 59.99,
+   "is_free": false,
+   "developers": [
+    "FromSoftware, Inc."
+   ],
+   "publishers": [
+    "FromSoftware, Inc.",
+    "Bandai Namco Entertainment"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "RPG"
+   ],
+   "tags": [
+    "Souls-like",
+    "Open World",
+    "Dark Fantasy",
+    "RPG",
+    "Difficult",
+    "Action RPG",
+    "Multiplayer",
+    "Third Person",
+    "Fantasy",
+    "Singleplayer"
+   ],
+   "total_reviews": 846517,
+   "positive_reviews": 789194,
+   "review_score_desc": null,
+   "pct_positive": 93.2,
+   "est_sales": 29628095,
+   "est_gross_usd": 1777389419,
+   "est_net_usd": 977564180,
+   "steamspy_owners": "20,000,000 .. 50,000,000",
+   "ccu_now": 32942
+  },
+  {
+   "appid": 4435490,
+   "name": "Call of Duty\u00ae: Modern Warfare\u00ae 4",
+   "release_date": "2026-10-22",
+   "price_usd": 69.99,
+   "is_free": false,
+   "developers": [
+    "Infinity Ward",
+    "Beenox",
+    "Digital Legends",
+    "Activision Shanghai",
+    "Raven Software",
+    "Treyarch",
+    "Sledgehammer Games",
+    "High Moon Studios"
+   ],
+   "publishers": [
+    "Activision"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action"
+   ],
+   "tags": [
+    "Shooter",
+    "Action",
+    "FPS",
+    "Multiplayer",
+    "Singleplayer",
+    "Story Rich",
+    "First-Person",
+    "Cinematic",
+    "Gun Customization",
+    "PvP"
+   ],
+   "total_reviews": 13908,
+   "positive_reviews": 9249,
+   "review_score_desc": null,
+   "pct_positive": 66.5,
+   "est_sales": 486780,
+   "est_gross_usd": 34069732,
+   "est_net_usd": 18738352,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 0
+  },
+  {
+   "appid": 4262460,
+   "name": "ROB RUN",
+   "release_date": "2026-11-04",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "Kefir"
+   ],
+   "publishers": [
+    "Kefir"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "Massively Multiplayer",
+    "RPG",
+    "Simulation",
+    "Free To Play",
+    "Early Access"
+   ],
+   "tags": [
+    "Early Access",
+    "Multiplayer",
+    "Extraction Shooter",
+    "Crime",
+    "Sandbox",
+    "Survival",
+    "Open World",
+    "Looter Shooter",
+    "Heist",
+    "PvP"
+   ],
+   "total_reviews": 214341,
+   "positive_reviews": 105520,
+   "review_score_desc": null,
+   "pct_positive": 49.2,
+   "est_sales": 7501935,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "10,000,000 .. 20,000,000",
+   "ccu_now": 124627
+  },
+  {
+   "appid": 1086940,
+   "name": "Baldur's Gate 3",
+   "release_date": "2023-08-03",
+   "price_usd": 59.99,
+   "is_free": false,
+   "developers": [
+    "Larian Studios"
+   ],
+   "publishers": [
+    "Larian Studios"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Adventure",
+    "RPG",
+    "Strategy"
+   ],
+   "tags": [
+    "RPG",
+    "Character Customization",
+    "Choices Matter",
+    "Turn-Based Combat",
+    "Story Rich",
+    "Sexual Content",
+    "Fantasy",
+    "CRPG",
+    "Adventure",
+    "Romance"
+   ],
+   "total_reviews": 773777,
+   "positive_reviews": 749254,
+   "review_score_desc": null,
+   "pct_positive": 96.8,
+   "est_sales": 27082195,
+   "est_gross_usd": 1624660878,
+   "est_net_usd": 893563482,
+   "steamspy_owners": "20,000,000 .. 50,000,000",
+   "ccu_now": 39242
+  },
+  {
+   "appid": 1172470,
+   "name": "Apex Legends\u2122",
+   "release_date": "2020-11-04",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "Respawn"
+   ],
+   "publishers": [
+    "Electronic Arts"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Free To Play"
+   ],
+   "tags": [
+    "Free to Play",
+    "Multiplayer",
+    "Battle Royale",
+    "FPS",
+    "Shooter",
+    "First-Person",
+    "PvP",
+    "Action",
+    "Hero Shooter",
+    "Team-Based"
+   ],
+   "total_reviews": 1086580,
+   "positive_reviews": 737750,
+   "review_score_desc": null,
+   "pct_positive": 67.9,
+   "est_sales": 38030300,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "100,000,000 .. 200,000,000",
+   "ccu_now": 73240
+  },
+  {
+   "appid": 438100,
+   "name": "VRChat",
+   "release_date": "2017-02-01",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "VRChat Inc."
+   ],
+   "publishers": [
+    "VRChat Inc."
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Massively Multiplayer",
+    "Simulation",
+    "Sports",
+    "Free To Play",
+    "Early Access"
+   ],
+   "tags": [
+    "VR",
+    "Free to Play",
+    "Multiplayer",
+    "Anime",
+    "Memes",
+    "Funny",
+    "Massively Multiplayer",
+    "First-Person",
+    "Open World",
+    "Early Access"
+   ],
+   "total_reviews": 278579,
+   "positive_reviews": 204269,
+   "review_score_desc": null,
+   "pct_positive": 73.3,
+   "est_sales": 9750265,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "20,000,000 .. 50,000,000",
+   "ccu_now": 95437
+  },
+  {
+   "appid": 1091500,
+   "name": "Cyberpunk 2077",
+   "release_date": "2020-12-09",
+   "price_usd": 59.99,
+   "is_free": false,
+   "developers": [
+    "CD PROJEKT RED"
+   ],
+   "publishers": [
+    "CD PROJEKT RED"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "RPG"
+   ],
+   "tags": [
+    "Cyberpunk",
+    "Open World",
+    "Nudity",
+    "Singleplayer",
+    "RPG",
+    "Story Rich",
+    "FPS",
+    "Sci-fi",
+    "Futuristic",
+    "First-Person"
+   ],
+   "total_reviews": 932641,
+   "positive_reviews": 819729,
+   "review_score_desc": null,
+   "pct_positive": 87.9,
+   "est_sales": 32642435,
+   "est_gross_usd": 1958219675,
+   "est_net_usd": 1077020821,
+   "steamspy_owners": "20,000,000 .. 50,000,000",
+   "ccu_now": 40045
+  },
+  {
+   "appid": 2406770,
+   "name": "Bodycam",
+   "release_date": "2024-06-07",
+   "price_usd": 33.32,
+   "is_free": false,
+   "developers": [
+    "Reissad"
+   ],
+   "publishers": [
+    "Reissad"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "Indie",
+    "Massively Multiplayer",
+    "Simulation",
+    "Strategy",
+    "Early Access"
+   ],
+   "tags": [
+    "Early Access",
+    "FPS",
+    "Realistic",
+    "Tactical",
+    "Multiplayer",
+    "Shooter",
+    "Horror",
+    "Military",
+    "First-Person",
+    "Co-op"
+   ],
+   "total_reviews": 81135,
+   "positive_reviews": 65785,
+   "review_score_desc": null,
+   "pct_positive": 81.1,
+   "est_sales": 2839725,
+   "est_gross_usd": 94619637,
+   "est_net_usd": 52040800,
+   "steamspy_owners": "2,000,000 .. 5,000,000",
+   "ccu_now": 3268
+  },
+  {
+   "appid": 252490,
+   "name": "Rust",
+   "release_date": "2018-02-08",
+   "price_usd": 39.99,
+   "is_free": false,
+   "developers": [
+    "Facepunch Studios"
+   ],
+   "publishers": [
+    "Facepunch Studios"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "Massively Multiplayer",
+    "RPG"
+   ],
+   "tags": [
+    "Survival",
+    "Crafting",
+    "Multiplayer",
+    "Open World",
+    "Open World Survival Craft",
+    "Building",
+    "PvP",
+    "Sandbox",
+    "Adventure",
+    "First-Person"
+   ],
+   "total_reviews": 1194688,
+   "positive_reviews": 1038541,
+   "review_score_desc": null,
+   "pct_positive": 86.9,
+   "est_sales": 41814080,
+   "est_gross_usd": 1672145059,
+   "est_net_usd": 919679782,
+   "steamspy_owners": "50,000,000 .. 100,000,000",
+   "ccu_now": 56464
+  },
+  {
+   "appid": 553850,
+   "name": "HELLDIVERS\u2122 2",
+   "release_date": "2024-02-08",
+   "price_usd": 39.99,
+   "is_free": false,
+   "developers": [
+    "Arrowhead Game Studios"
+   ],
+   "publishers": [
+    "PlayStation Publishing LLC"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action"
+   ],
+   "tags": [
+    "Online Co-Op",
+    "PvE",
+    "Third-Person Shooter",
+    "Multiplayer",
+    "Shooter",
+    "Action",
+    "Co-op",
+    "Sci-fi",
+    "Extraction Shooter",
+    "Capitalism"
+   ],
+   "total_reviews": 864087,
+   "positive_reviews": 638804,
+   "review_score_desc": null,
+   "pct_positive": 73.9,
+   "est_sales": 30243045,
+   "est_gross_usd": 1209419369,
+   "est_net_usd": 665180653,
+   "steamspy_owners": "20,000,000 .. 50,000,000",
+   "ccu_now": 28214
+  },
+  {
+   "appid": 3393110,
+   "name": "AION 2",
+   "release_date": "2026-10-05",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "NC"
+   ],
+   "publishers": [
+    "NC"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Massively Multiplayer",
+    "RPG",
+    "Free To Play"
+   ],
+   "tags": [
+    "Action",
+    "Adventure",
+    "Massively Multiplayer",
+    "RPG",
+    "Free To Play"
+   ],
+   "total_reviews": 27166,
+   "positive_reviews": 12225,
+   "review_score_desc": null,
+   "pct_positive": 45.0,
+   "est_sales": 950810,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 48235
+  },
+  {
+   "appid": 1149460,
+   "name": "ICARUS",
+   "release_date": "2021-12-03",
+   "price_usd": 37.49,
+   "is_free": false,
+   "developers": [
+    "RocketWerkz"
+   ],
+   "publishers": [
+    "RocketWerkz"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Simulation"
+   ],
+   "tags": [
+    "Survival",
+    "Open World Survival Craft",
+    "Multiplayer",
+    "Base Building",
+    "Online Co-Op",
+    "Crafting",
+    "Open World",
+    "Exploration",
+    "Co-op",
+    "Building"
+   ],
+   "total_reviews": 59013,
+   "positive_reviews": 44591,
+   "review_score_desc": null,
+   "pct_positive": 75.6,
+   "est_sales": 2065455,
+   "est_gross_usd": 77433907,
+   "est_net_usd": 42588649,
+   "steamspy_owners": "1,000,000 .. 2,000,000",
+   "ccu_now": 11725
+  },
+  {
+   "appid": 1172710,
+   "name": "Dune: Awakening",
+   "release_date": "2025-06-10",
+   "price_usd": 49.99,
+   "is_free": false,
+   "developers": [
+    "Funcom"
+   ],
+   "publishers": [
+    "Funcom"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Massively Multiplayer",
+    "RPG"
+   ],
+   "tags": [
+    "Open World Survival Craft",
+    "Survival",
+    "Exploration",
+    "Base Building",
+    "Story Rich",
+    "Adventure",
+    "PvE",
+    "Multiplayer",
+    "Sandbox",
+    "Singleplayer"
+   ],
+   "total_reviews": 70854,
+   "positive_reviews": 51777,
+   "review_score_desc": null,
+   "pct_positive": 73.1,
+   "est_sales": 2479890,
+   "est_gross_usd": 123969701,
+   "est_net_usd": 68183335,
+   "steamspy_owners": "2,000,000 .. 5,000,000",
+   "ccu_now": 10166
+  },
+  {
+   "appid": 2272360,
+   "name": "Warhammer 40,000: Dawn of War IV",
+   "release_date": "2026-12-03",
+   "price_usd": 59.99,
+   "is_free": false,
+   "developers": [
+    "KING Art"
+   ],
+   "publishers": [
+    "Deep Silver"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Strategy"
+   ],
+   "tags": [
+    "Action",
+    "Strategy"
+   ],
+   "total_reviews": 15292,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 535220,
+   "est_gross_usd": 32107847,
+   "est_net_usd": 17659316,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 8070
+  },
+  {
+   "appid": 1144200,
+   "name": "Ready or Not",
+   "release_date": "2023-12-13",
+   "price_usd": 49.99,
+   "is_free": false,
+   "developers": [
+    "VOID Interactive"
+   ],
+   "publishers": [
+    "VOID Interactive"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ],
+   "tags": [
+    "Tactical",
+    "Realistic",
+    "FPS",
+    "Shooter",
+    "Multiplayer",
+    "Singleplayer",
+    "Co-op",
+    "Horror",
+    "First-Person",
+    "Psychological Horror"
+   ],
+   "total_reviews": 273663,
+   "positive_reviews": 219011,
+   "review_score_desc": null,
+   "pct_positive": 80.0,
+   "est_sales": 9578205,
+   "est_gross_usd": 478814467,
+   "est_net_usd": 263347957,
+   "steamspy_owners": "5,000,000 .. 10,000,000",
+   "ccu_now": 10316
+  },
+  {
+   "appid": 2868840,
+   "name": "Slay the Spire 2",
+   "release_date": "2026-03-05",
+   "price_usd": 24.99,
+   "is_free": false,
+   "developers": [
+    "Mega Crit"
+   ],
+   "publishers": [
+    "Mega Crit"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Indie",
+    "Strategy",
+    "Early Access"
+   ],
+   "tags": [
+    "Indie",
+    "Strategy",
+    "Early Access"
+   ],
+   "total_reviews": 247664,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 8668240,
+   "est_gross_usd": 216619317,
+   "est_net_usd": 119140624,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 82716
+  },
+  {
+   "appid": 3764200,
+   "name": "Resident Evil Requiem",
+   "release_date": "2026-02-26",
+   "price_usd": 69.99,
+   "is_free": false,
+   "developers": [
+    "CAPCOM Co., Ltd."
+   ],
+   "publishers": [
+    "CAPCOM Co., Ltd."
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "tags": [
+    "Action",
+    "Adventure"
+   ],
+   "total_reviews": 122643,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 4292505,
+   "est_gross_usd": 300432424,
+   "est_net_usd": 165237833,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 5815
+  },
+  {
+   "appid": 381210,
+   "name": "Dead by Daylight",
+   "release_date": "2016-06-14",
+   "price_usd": 19.99,
+   "is_free": false,
+   "developers": [
+    "Behaviour Interactive Inc."
+   ],
+   "publishers": [
+    "Behaviour Interactive Inc."
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action"
+   ],
+   "tags": [
+    "Horror",
+    "Multiplayer",
+    "Survival Horror",
+    "Gore",
+    "Online Co-Op",
+    "Co-op",
+    "Survival",
+    "Team-Based",
+    "Violent",
+    "Third Person"
+   ],
+   "total_reviews": 706268,
+   "positive_reviews": 554593,
+   "review_score_desc": null,
+   "pct_positive": 78.5,
+   "est_sales": 24719380,
+   "est_gross_usd": 494140406,
+   "est_net_usd": 271777223,
+   "steamspy_owners": "10,000,000 .. 20,000,000",
+   "ccu_now": 35606
+  },
+  {
+   "appid": 3321460,
+   "name": "Crimson Desert Enhanced",
+   "release_date": "2026-03-19",
+   "price_usd": 69.99,
+   "is_free": false,
+   "developers": [
+    "Pearl Abyss"
+   ],
+   "publishers": [
+    "Pearl Abyss"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "tags": [
+    "Action",
+    "Adventure"
+   ],
+   "total_reviews": 130050,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 4551750,
+   "est_gross_usd": 318576982,
+   "est_net_usd": 175217340,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 12704
+  },
+  {
+   "appid": 1174180,
+   "name": "Red Dead Redemption 2",
+   "release_date": "2019-12-05",
+   "price_usd": 59.99,
+   "is_free": false,
+   "developers": [
+    "Rockstar Games"
+   ],
+   "publishers": [
+    "Rockstar Games"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "tags": [
+    "Open World",
+    "Story Rich",
+    "Western",
+    "Multiplayer",
+    "Adventure",
+    "Action",
+    "Realistic",
+    "Singleplayer",
+    "Shooter",
+    "Horses"
+   ],
+   "total_reviews": 901875,
+   "positive_reviews": 836973,
+   "review_score_desc": null,
+   "pct_positive": 92.8,
+   "est_sales": 31565625,
+   "est_gross_usd": 1893621843,
+   "est_net_usd": 1041492014,
+   "steamspy_owners": "10,000,000 .. 20,000,000",
+   "ccu_now": 35617
+  },
+  {
+   "appid": 216150,
+   "name": "MapleStory",
+   "release_date": "2012-08-09",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "NEXON Korea Corporation"
+   ],
+   "publishers": [
+    "Nexon America Inc."
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Massively Multiplayer",
+    "RPG",
+    "Free To Play"
+   ],
+   "tags": [
+    "MMORPG",
+    "2D Platformer",
+    "Free to Play",
+    "Character Customization",
+    "Loot",
+    "PvE",
+    "Side Scroller",
+    "Multiplayer",
+    "Anime",
+    "Cute"
+   ],
+   "total_reviews": 16382,
+   "positive_reviews": 9923,
+   "review_score_desc": null,
+   "pct_positive": 60.6,
+   "est_sales": 573370,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "2,000,000 .. 5,000,000",
+   "ccu_now": 15452
+  },
+  {
+   "appid": 1203620,
+   "name": "Enshrouded",
+   "release_date": "2026-10-15",
+   "price_usd": 39.99,
+   "is_free": false,
+   "developers": [
+    "Keen Games GmbH"
+   ],
+   "publishers": [
+    "Keen Games GmbH"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "RPG"
+   ],
+   "tags": [
+    "Open World",
+    "Survival",
+    "Base Building",
+    "Multiplayer",
+    "Online Co-Op",
+    "Crafting",
+    "RPG",
+    "Adventure",
+    "Exploration",
+    "Building"
+   ],
+   "total_reviews": 109087,
+   "positive_reviews": 94675,
+   "review_score_desc": null,
+   "pct_positive": 86.8,
+   "est_sales": 3818045,
+   "est_gross_usd": 152683619,
+   "est_net_usd": 83975990,
+   "steamspy_owners": "2,000,000 .. 5,000,000",
+   "ccu_now": 16611
+  },
+  {
+   "appid": 1799840,
+   "name": "Queen's Domain",
+   "release_date": "2026-10-30",
+   "price_usd": 19.99,
+   "is_free": false,
+   "developers": [
+    "Freshly Baked Games LLC"
+   ],
+   "publishers": [
+    "Future Friends Games"
+   ],
+   "team_class": "indie_with_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "RPG"
+   ],
+   "tags": [
+    "Dungeon Crawler",
+    "Exploration",
+    "First-Person",
+    "Dark Fantasy",
+    "Action RPG",
+    "RPG",
+    "3D",
+    "Metroidvania",
+    "Fantasy",
+    "Action-Adventure"
+   ],
+   "total_reviews": 22066,
+   "positive_reviews": 21191,
+   "review_score_desc": null,
+   "pct_positive": 96.0,
+   "est_sales": 772310,
+   "est_gross_usd": 15438476,
+   "est_net_usd": 8491162,
+   "steamspy_owners": "500,000 .. 1,000,000",
+   "ccu_now": 7002
+  },
+  {
+   "appid": 39210,
+   "name": "FINAL FANTASY XIV Online",
+   "release_date": "2014-02-18",
+   "price_usd": 19.99,
+   "is_free": false,
+   "developers": [
+    "Square Enix"
+   ],
+   "publishers": [
+    "Square Enix"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Massively Multiplayer",
+    "RPG"
+   ],
+   "tags": [
+    "MMORPG",
+    "RPG",
+    "Character Customization",
+    "Massively Multiplayer",
+    "Fantasy",
+    "JRPG",
+    "Story Rich",
+    "Open World",
+    "Multiplayer",
+    "Online Co-Op"
+   ],
+   "total_reviews": 79878,
+   "positive_reviews": 68987,
+   "review_score_desc": null,
+   "pct_positive": 86.4,
+   "est_sales": 2795730,
+   "est_gross_usd": 55886642,
+   "est_net_usd": 30737653,
+   "steamspy_owners": "2,000,000 .. 5,000,000",
+   "ccu_now": 18192
+  },
+  {
+   "appid": 2288340,
+   "name": "ACE COMBAT 8: WINGS OF THEVE",
+   "release_date": "2026-10-01",
+   "price_usd": 69.99,
+   "is_free": false,
+   "developers": [
+    "Bandai Namco Aces Inc."
+   ],
+   "publishers": [
+    "Bandai Namco Entertainment Inc."
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action"
+   ],
+   "tags": [
+    "Action"
+   ],
+   "total_reviews": 28143,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 985005,
+   "est_gross_usd": 68940499,
+   "est_net_usd": 37917274,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 6862
+  },
+  {
+   "appid": 1285190,
+   "name": "Borderlands 4",
+   "release_date": "2025-09-11",
+   "price_usd": 69.99,
+   "is_free": false,
+   "developers": [
+    "Gearbox Software"
+   ],
+   "publishers": [
+    "2K"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+   ],
+   "tags": [
+    "FPS",
+    "Looter Shooter",
+    "PvE",
+    "Open World",
+    "Loot",
+    "Co-op",
+    "Action RPG",
+    "First-Person",
+    "Action-Adventure",
+    "RPG"
+   ],
+   "total_reviews": 60511,
+   "positive_reviews": 35758,
+   "review_score_desc": null,
+   "pct_positive": 59.1,
+   "est_sales": 2117885,
+   "est_gross_usd": 148230771,
+   "est_net_usd": 81526924,
+   "steamspy_owners": "5,000,000 .. 10,000,000",
+   "ccu_now": 5183
+  },
+  {
+   "appid": 5246700,
+   "name": "Defilade",
+   "release_date": "2026-12-15",
+   "price_usd": 19.0,
+   "is_free": false,
+   "developers": [
+    "RBGames"
+   ],
+   "publishers": [
+    "RBGames"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Strategy",
+    "Early Access"
+   ],
+   "tags": [
+    "Strategy",
+    "Early Access"
+   ],
+   "total_reviews": 9707,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 339745,
+   "est_gross_usd": 6455155,
+   "est_net_usd": 3550335,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 9097
+  },
+  {
+   "appid": 4356430,
+   "name": "NBA 2K27",
+   "release_date": "2026-09-03",
+   "price_usd": 69.99,
+   "is_free": false,
+   "developers": [
+    "Visual Concepts"
+   ],
+   "publishers": [
+    "2K"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Sports"
+   ],
+   "tags": [
+    "Sports"
+   ],
+   "total_reviews": 5054,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 176890,
+   "est_gross_usd": 12380531,
+   "est_net_usd": 6809292,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 16067
+  },
+  {
+   "appid": 3751260,
+   "name": "The Blood of Dawnwalker",
+   "release_date": "2026-09-02",
+   "price_usd": 69.99,
+   "is_free": false,
+   "developers": [
+    "Rebel Wolves"
+   ],
+   "publishers": [
+    "Bandai Namco Entertainment"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+   ],
+   "tags": [
+    "Action",
+    "Adventure",
+    "RPG"
+   ],
+   "total_reviews": 24933,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 872655,
+   "est_gross_usd": 61077123,
+   "est_net_usd": 33592417,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 3027
+  },
+  {
+   "appid": 3940610,
+   "name": "EA SPORTS\u2122 Madden NFL 27",
+   "release_date": "2026-08-13",
+   "price_usd": 69.99,
+   "is_free": false,
+   "developers": [
+    "Tiburon"
+   ],
+   "publishers": [
+    "Electronic Arts"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Simulation",
+    "Sports",
+    "Strategy"
+   ],
+   "tags": [
+    "Simulation",
+    "Sports",
+    "Strategy"
+   ],
+   "total_reviews": 2134,
+   "positive_reviews": 939,
+   "review_score_desc": null,
+   "pct_positive": 44.0,
+   "est_sales": 74690,
+   "est_gross_usd": 5227553,
+   "est_net_usd": 2875154,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 4487
+  },
+  {
+   "appid": 578080,
+   "name": "PUBG: BATTLEGROUNDS",
+   "release_date": "2017-12-21",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "PUBG Corporation"
+   ],
+   "publishers": [
+    "KRAFTON, Inc."
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Massively Multiplayer",
+    "Free To Play"
+   ],
+   "tags": [
+    "Survival",
+    "Shooter",
+    "Battle Royale",
+    "Multiplayer",
+    "FPS",
+    "PvP",
+    "Third-Person Shooter",
+    "Action",
+    "Online Co-Op",
+    "Tactical"
+   ],
+   "total_reviews": 2738643,
+   "positive_reviews": 1658282,
+   "review_score_desc": null,
+   "pct_positive": 60.6,
+   "est_sales": 95852505,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "100,000,000 .. 200,000,000",
+   "ccu_now": 291787
+  },
+  {
+   "appid": 1222670,
+   "name": "The Sims\u2122 4",
+   "release_date": "2020-06-18",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "Maxis"
+   ],
+   "publishers": [
+    "Electronic Arts"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Simulation",
+    "Free To Play"
+   ],
+   "tags": [
+    "Life Sim",
+    "Free to Play",
+    "Character Customization",
+    "Building",
+    "Simulation",
+    "Romance",
+    "Singleplayer",
+    "Sandbox",
+    "Dating Sim",
+    "Relaxing"
+   ],
+   "total_reviews": 205223,
+   "positive_reviews": 177179,
+   "review_score_desc": null,
+   "pct_positive": 86.3,
+   "est_sales": 7182805,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "10,000,000 .. 20,000,000",
+   "ccu_now": 18427
+  },
+  {
+   "appid": 1449850,
+   "name": "Yu-Gi-Oh! Master Duel",
+   "release_date": "2022-01-18",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "KONAMI"
+   ],
+   "publishers": [
+    "KONAMI"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Simulation",
+    "Strategy",
+    "Free To Play"
+   ],
+   "tags": [
+    "Card Game",
+    "Free to Play",
+    "Trading Card Game",
+    "Strategy",
+    "Multiplayer",
+    "PvP",
+    "Anime",
+    "Card Battler",
+    "Turn-Based Tactics",
+    "Simulation"
+   ],
+   "total_reviews": 104425,
+   "positive_reviews": 73871,
+   "review_score_desc": null,
+   "pct_positive": 70.7,
+   "est_sales": 3654875,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "20,000,000 .. 50,000,000",
+   "ccu_now": 13512
+  },
+  {
+   "appid": 4078430,
+   "name": "STAR WARS: Galactic Racer\u2122",
+   "release_date": "2026-10-06",
+   "price_usd": 59.99,
+   "is_free": false,
+   "developers": [
+    "Fuse Games"
+   ],
+   "publishers": [
+    "Secret Mode"
+   ],
+   "team_class": "indie_with_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Racing",
+    "Simulation",
+    "Sports"
+   ],
+   "tags": [
+    "Action",
+    "Adventure",
+    "Racing",
+    "Simulation",
+    "Sports"
+   ],
+   "total_reviews": 8470,
+   "positive_reviews": 7115,
+   "review_score_desc": null,
+   "pct_positive": 84.0,
+   "est_sales": 296450,
+   "est_gross_usd": 17784035,
+   "est_net_usd": 9781219,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 1823
+  },
+  {
+   "appid": 5275590,
+   "name": "Dirt Town",
+   "release_date": "2026-12-04",
+   "price_usd": 24.99,
+   "is_free": false,
+   "developers": [
+    "Skyturns"
+   ],
+   "publishers": [
+    "Skyturns"
+   ],
+   "team_class": "self_published_indie",
+   "genres": [
+    "Indie",
+    "Simulation",
+    "Early Access"
+   ],
+   "tags": [
+    "Simulation",
+    "Sandbox",
+    "Multiplayer",
+    "Physics",
+    "Driving",
+    "Building",
+    "Automobile Sim",
+    "3D",
+    "Colorful",
+    "Early Access"
+   ],
+   "total_reviews": 6954,
+   "positive_reviews": 6697,
+   "review_score_desc": null,
+   "pct_positive": 96.3,
+   "est_sales": 243390,
+   "est_gross_usd": 6082316,
+   "est_net_usd": 3345273,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 12586
+  },
+  {
+   "appid": 2357570,
+   "name": "Overwatch\u00ae",
+   "release_date": "2023-08-10",
+   "price_usd": 0.0,
+   "is_free": true,
+   "developers": [
+    "Blizzard Entertainment, Inc."
+   ],
+   "publishers": [
+    "Blizzard Entertainment, Inc."
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Free To Play"
+   ],
+   "tags": [
+    "Action",
+    "Free To Play"
+   ],
+   "total_reviews": 178854,
+   "positive_reviews": 94793,
+   "review_score_desc": null,
+   "pct_positive": 53.0,
+   "est_sales": 6259890,
+   "est_gross_usd": 0,
+   "est_net_usd": 0,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 38117
+  },
+  {
+   "appid": 2483190,
+   "name": "Forza Horizon 6",
+   "release_date": "2026-05-18",
+   "price_usd": 69.99,
+   "is_free": false,
+   "developers": [
+    "Playground Games"
+   ],
+   "publishers": [
+    "Xbox Game Studios"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Racing",
+    "Simulation",
+    "Sports"
+   ],
+   "tags": [
+    "Racing",
+    "Simulation",
+    "Sports"
+   ],
+   "total_reviews": 105689,
+   "positive_reviews": 0,
+   "review_score_desc": null,
+   "pct_positive": null,
+   "est_sales": 3699115,
+   "est_gross_usd": 258901058,
+   "est_net_usd": 142395582,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 15461
+  },
+  {
+   "appid": 2399830,
+   "name": "ARK: Survival Ascended",
+   "release_date": "2023-10-25",
+   "price_usd": 44.99,
+   "is_free": false,
+   "developers": [
+    "Studio Wildcard",
+    "Grove Street Games",
+    "Instinct Games"
+   ],
+   "publishers": [
+    "Studio Wildcard",
+    "Snail Games USA"
+   ],
+   "team_class": "indie_with_publisher",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "Massively Multiplayer",
+    "RPG",
+    "Early Access"
+   ],
+   "tags": [
+    "Survival",
+    "Open World",
+    "Multiplayer",
+    "Dinosaurs",
+    "Base Building",
+    "Crafting",
+    "Building",
+    "Adventure",
+    "Sandbox",
+    "Action"
+   ],
+   "total_reviews": 114125,
+   "positive_reviews": 68967,
+   "review_score_desc": null,
+   "pct_positive": 60.4,
+   "est_sales": 3994375,
+   "est_gross_usd": 179706931,
+   "est_net_usd": 98838812,
+   "steamspy_owners": "2,000,000 .. 5,000,000",
+   "ccu_now": 27464
+  },
+  {
+   "appid": 2651280,
+   "name": "Marvel's Spider-Man 2",
+   "release_date": "2025-01-30",
+   "price_usd": 59.99,
+   "is_free": false,
+   "developers": [
+    "Insomniac Games",
+    "Nixxes Software"
+   ],
+   "publishers": [
+    "PlayStation Publishing LLC"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "tags": [
+    "Action",
+    "Open World",
+    "Singleplayer",
+    "Superhero",
+    "Adventure",
+    "Action-Adventure",
+    "Story Rich",
+    "Third Person",
+    "Comic Book",
+    "Controller"
+   ],
+   "total_reviews": 36759,
+   "positive_reviews": 30959,
+   "review_score_desc": null,
+   "pct_positive": 84.2,
+   "est_sales": 1286565,
+   "est_gross_usd": 77181034,
+   "est_net_usd": 42449568,
+   "steamspy_owners": "1,000,000 .. 2,000,000",
+   "ccu_now": 3330
+  }
+ ]
+}

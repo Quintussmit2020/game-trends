@@ -1,0 +1,17 @@
+{
+ "week": "2026-W53",
+ "generated_utc": "2027-01-01T05:50:05Z",
+ "counts": {
+  "most_played": 100,
+  "top_sellers": 46,
+  "new_releases_tracked": 1,
+  "indie_new_releases": 0
+ },
+ "breakouts": [],
+ "tag_momentum": [],
+ "assumptions": {
+  "review_multiplier": 35,
+  "net_factor": 0.55,
+  "note": "Revenue estimates are directional (Boxleiter method)."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "week": "2026-W53",
+ "window_days": 14,
+ "releases": [
+  {
+   "appid": 5707780,
+   "name": "Eat First",
+   "release_date": "2026-12-31",
+   "price_usd": 5.99,
+   "is_free": false,
+   "developers": [
+    "DodoModo",
+    "BoppoLoppo"
+   ],
+   "publishers": [
+    "RealifyGames"
+   ],
+   "team_class": "aaa_or_publisher",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Early Access"
+   ],
+   "tags": [
+    "Casual",
+    "Indie",
+    "Early Access"
+   ],
+   "total_reviews": 11,
+   "positive_reviews": 11,
+   "review_score_desc": null,
+   "pct_positive": 100.0,
+   "est_sales": 385,
+   "est_gross_usd": 2306,
+   "est_net_usd": 1268,
+   "steamspy_owners": "0 .. 20,000",
+   "ccu_now": 16,
+   "ai_disclosed": false,
+   "ai_note": null,
+   "ai_scope": null
+  }
+ ]
+}
